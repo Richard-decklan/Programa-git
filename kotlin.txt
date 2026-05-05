@@ -1,0 +1,20 @@
+Este es un texto
+package es.javautodidacta;
+
+public class OtrasBases {
+	public static void main (String[] args) {
+		int decimal = 100;
+		int binario = 0b100;
+		int octal = 0100;
+		int hexadecimal = 0x100;
+ 
+		System.out.println(decimal);		
+		System.out.println(binario);
+		System.out.println(octal);
+		System.out.println(hexadecimal);
+	}
+}
+
+APRENDÍZ: CRISTIAN RICARDO RODRÍGUEZ MOLINA
+FICHA: 3070265
+E-MAIL: richy980802@gmail.com
